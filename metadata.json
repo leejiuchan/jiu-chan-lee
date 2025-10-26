@@ -1,0 +1,5 @@
+{
+  "name": "Tools tạo Thumbnail video YouTube",
+  "description": "Một ứng dụng web đơn giản để tạo thumbnail cho YouTube bằng AI. Cho phép tạo nền, thêm và tùy chỉnh văn bản, nền nổi bật và tải xuống hình ảnh cuối cùng.",
+  "requestFramePermissions": []
+}
